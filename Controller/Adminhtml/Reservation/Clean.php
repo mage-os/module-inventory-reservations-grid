@@ -45,7 +45,7 @@ class Clean extends Action
         try {
             $this->cleanupReservations->execute();
         } catch (\Exception $exception) {
-            $this->logger->error($exception->getLogMessage());
+            $this->logger->error($exception->getMessage(), ['exception' => $exception]);
             $this->messageManager->addErrorMessage(
                 __('Couldn\'t clean up reservations. Please see server logs for more details')
             );

@@ -68,7 +68,7 @@ class MassDelete extends Action implements HttpPostActionInterface
                     $this->reservationResource->delete($product);
                     $reservationDeleted++;
                 } catch (\Exception $exception) {
-                    $this->logger->error($exception->getLogMessage());
+                    $this->logger->error($exception->getMessage(), ['exception' => $exception]);
                     $reservationDeletedError++;
                 }
             }
