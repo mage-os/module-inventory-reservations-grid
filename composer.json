@@ -18,6 +18,12 @@
         "magento/module-inventory-reservations-api": "*",
         "magento/module-inventory-reservations": "*"
     },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://mirror.mage-os.org"
+        }
+    ],
     "autoload": {
         "files": [
             "registration.php"
@@ -25,5 +31,8 @@
         "psr-4": {
             "MageOS\\InventoryReservationsGrid\\": ""
         }
+    },
+    "config": {
+        "allow-plugins": false
     }
 }
